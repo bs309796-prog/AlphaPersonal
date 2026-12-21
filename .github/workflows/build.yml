@@ -7,7 +7,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Unzip Alpha
         run: |
-          unzip -o AlphaPersonal.zip
+          unzip -o "*.zip"
           ls -la
           ls -la AlphaPersonal
       - uses: actions/setup-java@v4
